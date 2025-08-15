@@ -1,7 +1,6 @@
 # 🌐 Website Delivery with Amazon CloudFront
 
-**Author:** Evans Yeboah  
-**Role:** NextWork Student | Aspiring Cloud Security Engineer  
+
 **Focus:** DevSecOps, CDN Optimization, AWS Website Hosting  
 **Project Goal:** Deploy a static website using Amazon CloudFront to explore global content delivery, access control, and performance optimization.
 
